@@ -5,11 +5,14 @@
 @viewport{width:device-width}
 body{
 	overflow-x: hidden;
-	background: #778392;}
-.row-offcanvas{margin-top: 60px;}
+	background: #778392;
+}
+.row-offcanvas{
+	margin-top: 60px;
+}
 #catalog-wrapper{
-	margin: 0 auto;
 	overflow: hidden;
+	margin: 0 auto;
 	width: 100%;
 }
 	.slides{
@@ -21,25 +24,25 @@ body{
 		z-index: 1040;
 	}
 	#catalog{
-		margin: 0;
-		//border: 1px solid teal;
-		height: auto;
-		margin: 0;
-		padding: 0;
+		position: relative;
 		clear: both;
 		overflow: hidden;
+		margin: 0;
+		margin: 0;
+		padding: 0;
 		width: auto;
-		position: relative;
+		//border: 1px solid teal;
+		height: auto;
 	}
 		.catalog{
-			margin: 0;
+			position: relative;
 			//border: 1px solid green;
 			float: left;
-			position: relative;
-			list-style: none;
-			//width: 100%; 
-			height: auto; 
+			margin: 0; 
 			margin: 0;
+			//width: 100%; 
+			height: auto;
+			list-style: none;
 		}
 			.catalog h3{
 				//height: 25px;
@@ -47,26 +50,26 @@ body{
 				//text-align: center;
 			}
 			.backCatalog{
-				border-top-left-radius: 5px;
+				float: left;
 				width: 50%;
 				height: 100%;
-				float: left;
+				border-top-left-radius: 5px;
+				background-color: rgba(0,0,0,0.4);
 				//border: 1px solid black;
 				color: white;
-				cursor: pointer;
 				text-align: center;
 				line-height: 44px;
-				background-color: rgba(0,0,0,0.4);
+				cursor: pointer;
 			}
 			.list{
-				list-style-type: none;
 				margin: 0;
 				padding: 0;
+				list-style-type: none;
 			}
 			.catalog	li{
+				min-height: 20px;
 				//border-bottom: 1px solid black;
 				cursor: pointer;
-				min-height: 20px;
 			}
 			.catalog li.element{
 				padding-right: 20px;
@@ -82,10 +85,10 @@ body{
 				margin-left: 5px;
 			}
 	.topic_conent>.panel>.panel-heading{
-		font-family: inherit;
 		font-weight: 500;
-		line-height: 1.1;
 		font-size: 30px;
+		font-family: inherit;
+		line-height: 1.1;
 	}
 	#selects{
 		min-height: 100px;
@@ -93,42 +96,41 @@ body{
 		font-size: 20px;
 	}
 	.icd_select{
-		text-align: center;
-		height: 40px;
-		color: teal;
-		font-size: 18px;
-		cursor: pointer;
-		border: 1px solid #ccc;
 		-webkit-box-sizing: border-box;
 		-moz-box-sizing: border-box;
 		box-sizing: border-box;
+		height: 40px;
+		border: 1px solid #ccc;
+		color: teal;
+		text-align: center;
+		font-size: 18px;
+		cursor: pointer;
 	}
 	#selectSearchSubmit{
-		float:;
 		//height: 40px;
 		cursor: pointer;
 		//margin: 5px 0;
 	}
 	#select_code{
-		height: 20px;
-		font-size: 20px;
-		text-align: center;
 		margin: 10px 0;
+		height: 20px;
+		text-align: center;
+		font-size: 20px;
 	}
 	#select_result{
-		font-size: 20px;
 		margin: 10px;
+		font-size: 20px;
 	}
 	.tab-pane {display: visible}
 .bs-example{
+	display: block;
 	margin-right: 0;
 	margin-left: 0;
-	background-color: #fff;
-	border-color: #ddd;
 	border-width: 1px;
+	border-color: #ddd;
 	border-radius: 4px 4px 0 0;
+	background-color: #fff;
 	-webkit-box-shadow: none;
-	display: block;
 	box-shadow: none;
  }
  .panel-purple{
@@ -138,31 +140,31 @@ body{
 	.ui-autocomplete{padding: 10px 0;}
 	.ui-menu-item{cursor: pointer;}
 	.ui-menu-item.sub{padding-left: 25px}
-	.ui-state-focus{background-color: #337ab7;border-color: #337ab7;color: white}
+	.ui-state-focus{border-color: #337ab7;background-color: #337ab7;color: white}
 	.back_bottom{
 		height: 30px;
 		border-radius: 0 0 0 10px;
 	}
 		.back_bottom span{top: -5px;}
 	.panel_bottom{
-		border-radius: 0 0 10px 10px;
 		height: 30px;
+		border-radius: 0 0 10px 10px;
 	}
 	.ui-helper-hidden-accessible{display: none}
 .result{display: none;}
 .bs-callout {
-	background-color: white;
-	padding: 20px;
 	margin: 20px 0px;
+	padding: 20px;
 	border-width: 1px 1px 1px 5px;
 	border-style: solid;
 	border-color: #EEE;
+	border-radius: 3px;
+	border-image: none;
+	background-color: white;
 	-moz-border-top-colors: none;
 	-moz-border-right-colors: none;
 	-moz-border-bottom-colors: none;
 	-moz-border-left-colors: none;
-	border-image: none;
-	border-radius: 3px;
 }
 .bs-callout h4{
 	margin-top: 0;
@@ -196,21 +198,21 @@ body{
 	color:#1b809e
 }
 .color-swatches{
-	margin: 0 -5px;
-	overflow: hidden
+	overflow: hidden;
+	margin: 0 -5px
 }
 .color-swatch{
 	float: left;
+	margin: 0 5px;
 	width: 60px;
 	height: 60px;
-	margin: 0 5px;
 	border-radius: 3px
 }
 .modal{z-index:1050;}
 #logo_block{float:left;}
 .btn.iLink{
-	padding: 1px 6px;
 	margin-top: -10px;
+	padding: 1px 6px;
 	font-size: 18px;
 }
 
@@ -225,35 +227,35 @@ body{
 .container-full{
 	margin-right: auto;
 	margin-left: auto;
-	padding-left: 0;
 	padding-right: 0;
+	padding-left: 0;
 }
 .full-width{
-	padding-left: 0;
 	padding-right: 0;
+	padding-left: 0;
 }
 .navmenu{ z-index: 0; }
 /**/
 @media (max-width: 767px) {
-	.full-width-xs{ padding-left: 0; padding-right: 0; }
+	.full-width-xs{ padding-right: 0; padding-left: 0; }
 	.pull-left-xs{ float: left !important; }
 	.pull-right-xs{ float: right !important; }
 	.unrow-xs{ margin: 0; }
 }
 @media (min-width: 768px) and (max-width: 991px) {
-	.full-width-sm{ padding-left: 0; padding-right: 0; }
+	.full-width-sm{ padding-right: 0; padding-left: 0; }
 	.pull-left-sm{ float: left !important; }
 	.pull-right-sm{ float: right !important; }
 	.unrow-sm{ margin: 0; }
 }
 @media (min-width: 992px) and (max-width: 1199px) {
-	.full-width-md{ padding-left: 0; padding-right: 0; }
+	.full-width-md{ padding-right: 0; padding-left: 0; }
 	.pull-left-md{ float: left !important; }
 	.pull-right-md{ float: right !important; }
 	.unrow-md{ margin: 0; }
 }
 @media (min-width: 1200px) {
-	.full-width-lg{ padding-left: 0; padding-right: 0; }
+	.full-width-lg{ padding-right: 0; padding-left: 0; }
 	.pull-left-lg{ float: left !important; }
 	.pull-right-lg{ float: right !important; }
 	.unrow-lg{ margin: 0; }
@@ -267,12 +269,12 @@ body{
 }
 a>: hover{opacity: 0.7}
 .noselect{
-	-webkit-touch-callout: none;
 	-webkit-user-select: none;
 	-khtml-user-select: none;
 	-moz-user-select: none;
 	-ms-user-select: none;
 	user-select: none;
+	-webkit-touch-callout: none;
 }
 .navbar-inverse, .footer-inverse,
 .panel-info>.panel-heading, .panel-primary>.panel-heading,
