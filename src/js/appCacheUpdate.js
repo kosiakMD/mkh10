@@ -4,9 +4,9 @@
  * or Confirm if absents
  * 4552929+kosiakMD@users.noreply.github.com
  * Anton Kosiak <4552929+kosiakMD@users.noreply.github.com>
- */ 
+ */
 "use strict"
-// 
+//
 window.applicationCache.addEventListener('updateready', function(e) {
 	if (window.applicationCache.status == window.applicationCache.UPDATEREADY) {
 		window.applicationCache.swapCache();
@@ -17,11 +17,8 @@ window.applicationCache.addEventListener('updateready', function(e) {
 			$modal.find(".btn-confrim").click(function(){
 				window.location.reload();
 			});
-		}
-		else{
-			if (confirm('Доступна нова версія Веб-додатку. Завантажити?')) {
-				window.location.reload();
-			}
+		}else if (confirm('Доступна нова версія Веб-додатку. Завантажити?')) {
+			window.location.reload();
 		}
 	}
 }, false);
